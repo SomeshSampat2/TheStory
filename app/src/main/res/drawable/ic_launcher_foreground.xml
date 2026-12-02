@@ -1,14 +1,67 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- A soft rose heart, centered in the adaptive-icon safe zone -->
-    <path
-        android:fillColor="#F26D85"
-        android:pathData="M54,78 C48,72 28,58 28,41 C28,31 35,25 43,25 C48,25 52,28 54,32 C56,28 60,25 65,25 C73,25 80,31 80,41 C80,58 60,72 54,78 Z" />
-    <path
-        android:fillColor="#F4A9B8"
-        android:fillAlpha="0.55"
-        android:pathData="M40,34 C37,34 34,37 34,41 C34,44 36,47 38,50 C36,44 37,38 40,34 Z" />
+    <!-- A bold capital N with a deep, layered midnight shadow -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.88"
+        android:scaleY="0.88">
+        <group
+            android:translateX="5.5"
+            android:translateY="6.5">
+            <path
+                android:fillAlpha="0.24"
+                android:fillColor="@color/black"
+                android:pathData="M32,78 L32,30 L42,30 L66,64 L66,30 L76,30 L76,78 L66,78 L42,46 L42,78 Z" />
+        </group>
+        <group
+            android:translateX="4.2"
+            android:translateY="5">
+            <path
+                android:fillAlpha="0.32"
+                android:fillColor="@color/black"
+                android:pathData="M32,78 L32,30 L42,30 L66,64 L66,30 L76,30 L76,78 L66,78 L42,46 L42,78 Z" />
+        </group>
+        <group
+            android:translateX="3"
+            android:translateY="3.7">
+            <path
+                android:fillAlpha="0.42"
+                android:fillColor="@color/black"
+                android:pathData="M32,78 L32,30 L42,30 L66,64 L66,30 L76,30 L76,78 L66,78 L42,46 L42,78 Z" />
+        </group>
+        <group
+            android:translateX="1.8"
+            android:translateY="2.3">
+            <path
+                android:fillAlpha="0.52"
+                android:fillColor="@color/black"
+                android:pathData="M32,78 L32,30 L42,30 L66,64 L66,30 L76,30 L76,78 L66,78 L42,46 L42,78 Z" />
+        </group>
+        <group
+            android:translateX="0.8"
+            android:translateY="1">
+            <path
+                android:fillAlpha="0.72"
+                android:fillColor="@color/story_rose_deep"
+                android:pathData="M32,78 L32,30 L42,30 L66,64 L66,30 L76,30 L76,78 L66,78 L42,46 L42,78 Z" />
+        </group>
+        <path android:pathData="M32,78 L32,30 L42,30 L66,64 L66,30 L76,30 L76,78 L66,78 L42,46 L42,78 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="32"
+                    android:startY="29"
+                    android:endX="77"
+                    android:endY="80"
+                    android:startColor="@color/story_cream"
+                    android:centerColor="@color/story_gold"
+                    android:endColor="@color/story_rose" />
+            </aapt:attr>
+        </path>
+    </group>
 </vector>
